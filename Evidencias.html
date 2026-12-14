@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Asignación 5 · Git y GitHub</title>
+<style>
+body{font:16px Arial;color:#173452;background:#edf3f6;margin:auto;max-width:850px}
+section,header{background:white;margin:20px;padding:28px}
+small{color:#00766c;font-weight:bold}h1{font-size:23px}
+img{display:block;max-width:100%;max-height:58vh;margin:12px auto}
+button{background:#164672;color:white;padding:12px;border:none}
+@page{size:A4;margin:15mm}
+@media print{header,input{display:none}body{background:white}section{margin:0;padding:0;break-before:page}section:first-of-type{break-before:auto}img{max-height:175mm}}
+</style>
+<header>Escribe tu nombre y pega el enlace en la primera hoja. Selecciona una captura por apartado. Mantén la pestaña abierta hasta guardar el PDF. Si recargas, perderás los cambios.<p><button onclick="print()">Imprimir / Guardar como PDF</button></p></header>
+<script>
+['Estructura final del proyecto','Inicialización de Git','Primer commit','Cambios antes del segundo commit · git status','Diferencias locales · git diff','Segundo commit e historial','Repositorio publicado en GitHub','Los dos commits en GitHub','Diferencias del segundo commit en GitHub'].forEach((title,i)=>{
+let s=document.createElement('section')
+s.innerHTML='<small>UTP · Centro Regional de Colón &nbsp; / &nbsp; Desarrollo de Software V · LAB-2</small>'+(i?'':'<h1>Asignación 5 · Git y GitHub</h1><p contenteditable>Yaniel West</p><p contenteditable>Pega aquí la URL del repositorio</p>')+'<h2>'+(i+1)+'. '+title+'</h2><input type=file accept="image/*"><img>'
+let f=s.querySelector('input')
+f.onchange=()=>{if(f.files.length)s.lastChild.src=URL.createObjectURL(f.files[0])}
+document.body.append(s)
+})
+</script></html>
